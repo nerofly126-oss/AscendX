@@ -4,7 +4,6 @@ __pycache__/
 *.class
 
 # Virtual environments
-.env
 .venv/
 env/
 venv/
@@ -17,7 +16,6 @@ venv/
 migrations/
 
 # IDEs
-.vscode/
 .idea/
 
 # OS files
@@ -30,3 +28,5 @@ dist/
 
 # Jupyter Notebook
 .ipynb_checkpoints
+config.bat
+node_modules
